@@ -69,6 +69,6 @@ chatbot/
 
 ## 👤 Author
 
-* **Your Name** – [GitHub Profile](https://github.com/your-username)
+* **Chukwuemeka Agustine Anoliefo** 
 
 ---
