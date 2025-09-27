@@ -1,0 +1,5 @@
+{
+  "hello": ["Hi there!", "Hello!", "Hey! How can I help you?"],
+  "how are you": ["I'm a bot, but I'm doing fine!", "All good here!"],
+  "bye": ["Goodbye!", "See you later!", "Bye! Have a great day!"]
+}
